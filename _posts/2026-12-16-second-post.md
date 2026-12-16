@@ -12,6 +12,7 @@ tags: [Godot, AI]
    We can give reference or direction to the AI so it understand what we want. Let the AI serch and reserch reference and share its analysis with us.
 
 -  **Create Concepts from AI Analysis**
+   The Concept helps us verify that the AI truly understands and gives us a clear definition to follow when generating images.
    
 -  **Let AI Generate a List of Image Ideas**  
    For example, I used *Contra* as a sample to analyze, and then added new style to the concept. The AI give me a lot of details-which I really need because I can't analyze that much information on my own.
