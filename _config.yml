@@ -1,0 +1,11 @@
+title: GameWing
+description: Unity, Godot, Blender and AI
+url: "https://GameWing.github.io"
+baseurl: ""
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+
+markdown: kramdown
