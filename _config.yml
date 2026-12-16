@@ -1,7 +1,11 @@
+
 title: GameWing
+
 description: Unity, Godot, Blender and AI
-url: "https://GameWing.github.io"
-baseurl: ""
+
+url: "https://bobho.github.io"
+
+baseurl: "/GameWing"
 
 theme: minima
 
