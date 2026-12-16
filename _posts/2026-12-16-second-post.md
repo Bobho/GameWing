@@ -17,7 +17,7 @@ tags: [Godot, AI]
 -  **Let AI Generate a List of Image Ideas**<br>
    For example, I used *Contra* as a sample to analyze, and then added new style to the concept. The AI give me a lot of details-which I really need because I can't analyze that much information on my own.
 
-## Create Prompts From the Analyze Data  
+## Create Prompts from the Analysis Data  
 
 -  **Let AI Generate Prompts Based on the Image List**<br>
    The AI provides a list of objects based on analyzed data. Using this data, We generate prompts and save them as an `.md` file.
