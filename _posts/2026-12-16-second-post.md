@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Create Image Source With AI(Gemini)|Dev Diary #1 "
+title: "Create Image Source With AI (Gemini) | Dev Diary #1 "
 date: 2026-12-16
 categories: [Game Development]
 tags: [Godot, AI]
