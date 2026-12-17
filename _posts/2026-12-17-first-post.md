@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Set Up The Game Screen With AI (Antigravity) | Dev Diary #2"
+title: "Set Up The Game Screen With AI (Antigravity) | Fake 3D Shooter Diary #2"
 date: 2026-12-17
 categories: [Game Development]
 tags: [Godot, AI]
