@@ -7,27 +7,39 @@ tags: [Godot, AI]
 ---
 
 ## Create Area2D Node for the Player
-- **Create a Sprite2D to Show Images**<br>
+
+- **Create a Sprite2D to Show Images**
+
   `Sprite2D` displays the generated images, so we add player's sprite here.
 
-- **Create CollisionShape2D for Detection**<br>
+- **Create CollisionShape2D for Detection**
+
   `CollisionShape2D` detects other `Area2D` nodes-such as bullets or spikeRoller to handle damages.
 
 ## Tell AI What We Want
-- **Thinking About The Features We Need**<br>
+
+- **Thinking About The Features We Need**
+
   First, we need to clarify what do we want and analize the required features.  Since we need to control the player, movement is the first priorty.    
 
-- **Writing Clear Prompts in Nature Language**<br>
+- **Writing Clear Prompts in Nature Language**
+
   We should write clear prompts or nature language so the AI understands our  intent. Describing the situation helps and precise detials matter. 
 
 ## Tell AI What Is In Scene
-- **Share the Scene Context**<br>
+
+- **Share the Scene Context**
+
   The more the AI knows about our scene hierarchy, the more accurate its response will be. Without context, the AI may suggest a differect approach that is confusing and hard to follow.
 
 ## Tell AI to Output a Script
-- **Give AI A Clear Goal**<br>
+
+- **Give AI A Clear Goal**
+
   Finally, the AI needs to know the expected output format-an image or a script-so we must state the goal clearly.
 
 ## Test
-- **Always Test**<br>
+
+- **Always Test**
+
   AI isn't always right, so we need to verify its output every time. Testing  help us to understand the generated script better and make sure it works properly. 
