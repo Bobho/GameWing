@@ -33,4 +33,4 @@ tags: [Godot, AI]
    We take the list of prompts and paste them into the AI to generate images one by one. This step requires a lot of  patience. 
 
 
-![reference](..\assets\Old_reference.webp)
+![reference]({{'/assets/Old_reference.webp'|relative_url}})
