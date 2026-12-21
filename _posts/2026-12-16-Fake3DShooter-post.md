@@ -31,3 +31,6 @@ tags: [Godot, AI]
 -  **Copy Prompts One by One to Generate Images**
 
    We take the list of prompts and paste them into the AI to generate images one by one. This step requires a lot of  patience. 
+
+
+![reference](..\assets\Old_reference.webp)
