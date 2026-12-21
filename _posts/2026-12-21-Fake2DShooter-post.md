@@ -26,4 +26,4 @@ tags: [Godot, AI]
 
 - **Generate the Image from the Prompt**
 
-  Using prompt to generated shooting image wasn't smooth. Explaning how to aim the gun straight forward is hard, so it usually generates two hands rised holding the gun. I realized that AI doesn't easily to understand what "forwatd" means, or my prompt wasn't clear enough to explain it(this is not easy). After many trials and earrors ,I found that aiming/holding upward works, and finally got a suitable image.
+  Using prompt to generated shooting image wasn't smooth. Explaning how to aim the gun straight forward is hard, so it usually generates two hands rised holding the gun. I realized that AI doesn't easily to understand what "forwatd" means, or my prompt wasn't clear enough to explain it(this is not easy). After many trials and errors ,I found that aiming/holding upward works, and finally got a suitable image.
