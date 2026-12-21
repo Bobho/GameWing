@@ -10,11 +10,11 @@ tags: [Godot, AI]
 
 - **Analyze the Player Idle Image with AI**
 
-  To help AI understand what we want to do with the image, ask it to analyze the style, backgrund color, shapes, pose and other details.
+  To help AI understand what we want to do with the image, ask it to analyze the style, background color, shapes, pose and other details.
 
 - **Change the Pose Based On Analysis**
   
-  Once the AI understand the image, we can ask it to propose pose changes based on the analysis and output thwm as a list.
+  Once the AI understand the image, we can ask it to propose pose changes based on the analysis and output them as a list.
 
 ## Create a Vedio Prompt From the Analysis
 
@@ -24,7 +24,7 @@ tags: [Godot, AI]
 
 - **Core Style and Requirements**
 
-  A good prompt needs teo parts: The core style to keep the output consistent and the specific changes we wants. Both are essential for image and video generation.
+  A good prompt needs two parts: The core style to keep the output consistent and the specific changes we wants. Both are essential for image and video generation.
 
 - **Save the prompt to `.md`**
 
