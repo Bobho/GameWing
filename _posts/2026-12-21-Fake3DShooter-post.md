@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Create Player Shoot Animation With AI (Gemini) | Fake 3D Shooter Diary #5"
-date: 2026-12-20
+date: 2026-12-21
 categories: [Game Development]
 tags: [Godot, AI]
 ---
