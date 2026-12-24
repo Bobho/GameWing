@@ -9,6 +9,8 @@ tags:
  - Gemini
 ---
 
+![reference]({{'/assets/images/2026-12-19.png'|relative_url}})
+
 ## Analyze the Player Idle Image 
 
 - **Analyze the Player Idle Image with AI**
@@ -64,4 +66,3 @@ tags:
   Photopea can align both poses to the same canvas size. But as metioned earlier, it is slow and tedious. I had Antigravity build a custom Cnavas Tool to overlay two sequences and adjust their position and scale.
 
 
-![reference]({{'/assets/images/2026-12-19.png'|relative_url}})

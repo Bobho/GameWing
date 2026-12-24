@@ -9,6 +9,8 @@ tags:
  - Gemini
 ---
 
+![reference]({{'/assets/images/2026-12-17.png'|relative_url}})
+
 ## Clear Background to Transparent
 
 - **All Images Background Need to Have A Solid Color**
@@ -39,4 +41,3 @@ tags:
 
   Finally, we need to check the node structure and adjust things-usually like positions. Because parent node is always at zero(0,0), we don't always want everything placed there. We also need to create separate scenes for player, enemys, bullets, hand grenades and spike rollers, etc.
 
-  ![reference]({{'/assets/images/2026-12-17.png'|relative_url}})

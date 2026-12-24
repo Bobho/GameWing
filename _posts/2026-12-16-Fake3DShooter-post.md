@@ -9,6 +9,8 @@ tags:
  - Gemini
 ---
 
+![reference]({{'/assets/images/2026-12-16.webp'|relative_url}})
+
 ## How To Create a Concept with AI(Gemini)
 
 -  **Provide Reference To AI**
@@ -36,4 +38,3 @@ tags:
    We take the list of prompts and paste them into the AI to generate images one by one. This step requires a lot of  patience. 
 
 
-![reference]({{'/assets/images/2026-12-16.webp'|relative_url}})
