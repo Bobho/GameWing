@@ -64,4 +64,4 @@ tags:
   Photopea can align both poses to the same canvas size. But as metioned earlier, it is slow and tedious. I had Antigravity build a custom Cnavas Tool to overlay two sequences and adjust their position and scale.
 
 
-![reference]({{'/assets/imges/2026-12-19.png'|relative_url}})
+![reference]({{'/assets/images/2026-12-19.png'|relative_url}})
