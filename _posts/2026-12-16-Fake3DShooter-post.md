@@ -36,4 +36,4 @@ tags:
    We take the list of prompts and paste them into the AI to generate images one by one. This step requires a lot of  patience. 
 
 
-![reference]({{'/assets/2026-12-16.webp'|relative_url}})
+![reference]({{'/assets/imges/2026-12-16.webp'|relative_url}})
