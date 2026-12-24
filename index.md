@@ -12,18 +12,8 @@ technical tutorials, and experiments.
 
 ## Development Projects
 
-### Unity
+### Godot
 
 - [Fake 3D Shooter](projects/fake-3d-shooter/)
 
-### Godot
 
-- [Godot 2D Game](projects/godot-2d-game/)
-
-### Blender
-
-- [Blender Projects](projects/blender-projects/)
-
-### AI Development
-
-- [AI Experiments](projects/ai-experiments/)
