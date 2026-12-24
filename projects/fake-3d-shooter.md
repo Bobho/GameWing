@@ -16,10 +16,10 @@ game development and asset creation.
 
 ## Development Details
 
-- Game Engine: Unity
-- Programming: C#
+- Game Engine: Godot
+- Programming: GDScript
 - AI Tools: Gemini, Antigravity
-- Project Type: 3D Shooter
+- Project Type: Fake 3D Shooter
 
 ## Development Diary
 
