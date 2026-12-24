@@ -46,7 +46,7 @@ tags: [Godot, AI]
 
 - **Use Photopea or a Custom Tool**
 
- Keeping every frame is too heavey, so need to reduce the frame count. Photopea can pick up frames manually,  but it is slow and awkward when you want precise frame reduction. Using a custom sequence-reduction tool built with Antigravity makes adjuesting frame counts much easier.
+  Keeping every frame is too heavey, so need to reduce the frame count. Photopea can pick up frames manually,  but it is slow and awkward when you want precise frame reduction. Using a custom sequence-reduction tool built with Antigravity makes adjuesting frame counts much easier.
 
 ## Clear the Background to Transparent
 
@@ -58,4 +58,7 @@ tags: [Godot, AI]
 
 - **Use Photopea or a Custom Tool**
 
-   Photopea can align both poses to the same canvas size. But as metioned earlier, it is slow and tedious. I had Antigravity build a custom Cnavas Tool to overlay two sequences and adjust their position and scale.
+  Photopea can align both poses to the same canvas size. But as metioned earlier, it is slow and tedious. I had Antigravity build a custom Cnavas Tool to overlay two sequences and adjust their position and scale.
+
+
+![reference]({{'/assets/2026-12-19.png'|relative_url}})
