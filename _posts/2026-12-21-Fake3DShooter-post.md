@@ -2,8 +2,11 @@
 layout: post
 title: "Create Player Shoot Animation With AI (Gemini) | Fake 3D Shooter Diary #5"
 date: 2026-12-21
-categories: [Game Development]
-tags: [Godot, AI]
+categories:
+ - fake-3d-shooter
+tags:
+ - Godot
+ - Gemini
 ---
 
 ## Analyze the Shooting Pose from the Player Idle Image 

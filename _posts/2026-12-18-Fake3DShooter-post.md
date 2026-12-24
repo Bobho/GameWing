@@ -2,8 +2,11 @@
 layout: post
 title: "Set Up Player Movement With AI (Gemini) | Fake 3D Shooter Diary #3"
 date: 2026-12-18
-categories: [Game Development]
-tags: [Godot, AI]
+categories:
+ - fake-3d-shooter
+tags:
+ - Godot
+ - Gemini
 ---
 
 ## Create Area2D Node for the Player
@@ -43,3 +46,4 @@ tags: [Godot, AI]
 - **Always Test**
 
   AI isn't always right, so we need to verify its output every time. Testing  help us to understand the generated script better and make sure it works properly. 
+

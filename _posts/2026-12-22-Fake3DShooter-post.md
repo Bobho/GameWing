@@ -2,8 +2,11 @@
 layout: post
 title: "Create Player Shoot Script With AI (Gemini) | Fake 3D Shooter Diary #6"
 date: 2026-12-22
-categories: [Game Development]
-tags: [Godot, AI]
+categories:
+ - fake-3d-shooter
+tags:
+ - Godot
+ - Gemini
 ---
 
 ## Tell AI What We Want

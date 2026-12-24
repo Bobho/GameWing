@@ -2,8 +2,11 @@
 layout: post
 title: "Create Images With AI (Gemini) | Fake 3D Shooter Diary #1"
 date: 2026-12-16
-categories: [Game Development]
-tags: [Godot, AI]
+categories:
+ - fake-3d-shooter
+tags:
+ - Godot
+ - Gemini
 ---
 
 ## How To Create a Concept with AI(Gemini)

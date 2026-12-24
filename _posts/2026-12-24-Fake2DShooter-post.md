@@ -2,8 +2,11 @@
 layout: post
 title: "Create Player Run Shoot Animation With AI (Gemini) | Fake 3D Shooter Diary #7"
 date: 2026-12-24
-categories: [Game Development]
-tags: [Godot, AI]
+categories:
+ - fake-3d-shooter
+tags:
+ - Godot
+ - Gemini
 ---
 
 ## Create the Run-Shoot Image Prompt from the Analysis

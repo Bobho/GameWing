@@ -2,8 +2,11 @@
 layout: post
 title: "Create Player Run Animation With AI (Gemini) | Fake 3D Shooter Diary #4"
 date: 2026-12-19
-categories: [Game Development]
-tags: [Godot, AI]
+categories:
+ - fake-3d-shooter
+tags:
+ - Godot
+ - Gemini
 ---
 
 ## Analyze the Player Idle Image 
