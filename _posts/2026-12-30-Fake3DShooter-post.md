@@ -26,7 +26,7 @@ tags:
 
 - **Create an Explosion Sprite Sheeet**
 
-  Use AI to generate an explosion sprite sheet. Usually, the first result isn't directly useable because it includes the turret inside the frames, so we need to ask AI to extract the explosion. The Spacing between frames is also uneven, so I use `Photopea` to align and adjust each frame.
+  Use AI to generate an explosion sprite sheet. Usually, the first result isn't directly useable because it includes the turret inside the frames, so we need to ask AI to extract the explosion. The spacing between frames is also uneven, so I use `Photopea` to align and adjust each frame.
 
 - **Make Explosion Animaion**
 
@@ -36,7 +36,7 @@ tags:
 
 - **Change to a Circular Shape for Rotation**
 
-  The Original turret had a square base, thich didn't look when rotating. So I generated both the intact and broken turret Images with a circular shape.
+  The original turret had a square base, which didn't look when rotating. So I generated both the intact and broken turret Images with a circular shape.
 
 ## Turret Shooting
 
