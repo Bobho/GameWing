@@ -9,6 +9,8 @@ tags:
  - Gemini
 ---
 
+![reference]({{'/assets/images/2026-12-21.png'|relative_url}})
+
 ## Analyze the Shooting Pose from the Player Idle Image 
 
 - **Analyze the Idle Image with AI**

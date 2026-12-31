@@ -9,6 +9,11 @@ tags:
  - Gemini
 ---
 
+![reference]({{'/assets/images/2026-12-30-1.png'|relative_url}})
+![reference]({{'/assets/images/2026-12-30-2.png'|relative_url}})
+![reference]({{'/assets/images/2026-12-30-3.png'|relative_url}})
+![reference]({{'/assets/images/2026-12-30-4.png'|relative_url}})
+
 ## Generate Turret, Broken & Explosion Images
 
 - **Use the Original Turret from the Concept Image**

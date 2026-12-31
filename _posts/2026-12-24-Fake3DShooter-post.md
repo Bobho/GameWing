@@ -9,6 +9,8 @@ tags:
  - Gemini
 ---
 
+![reference]({{'/assets/images/2026-12-24.png'|relative_url}})
+
 ## Create the Run-Shoot Image Prompt from the Analysis
 
 - **Analyze the Run-Shoot Pose from the Idle Image**
